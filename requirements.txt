@@ -1,0 +1,11 @@
+streamlit
+streamlit-webrtc
+torch
+torchaudio
+noisereduce
+pydub
+av
+numpy
+scipy
+
+DeepFilterNet
